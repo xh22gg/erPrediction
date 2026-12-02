@@ -1,0 +1,22 @@
+Package: erPrediction
+Type: Package
+Title: Predict Estrogen Receptor Status from METABRIC Gene Expression
+Version: 1.0.0
+Authors@R: person("Xuanhe", "Guo", email = "xuanhe.Guo22@student.xjtlu.edu.cn",
+    role = c("aut", "cre"))
+Description: A regularised logistic regression model (elastic net) that predicts
+    the estrogen receptor (ER) status of breast tumours from METABRIC-compatible
+    mRNA expression z-scores. The package provides functions to train the model,
+    predict ER status for single samples or whole batches, evaluate performance
+    with ROC/PRC curves and bootstrap confidence intervals, interpret the model
+    with SHAP values, and write a model performance report.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: glmnet, stats, utils, grDevices
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+URL: https://github.com/xh22gg/erPrediction
+BugReports: https://github.com/xh22gg/erPrediction/issues
+Config/testthat/edition: 3
+RoxygenNote: 7.3.3
+Roxygen: list(markdown = TRUE)
