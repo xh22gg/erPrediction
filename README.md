@@ -78,7 +78,7 @@ x <- as.matrix(lab[, model$features])
 y <- as.integer(lab$er_status == "Positive")
 
 metrics <- evaluate_er_models(list(compact = model), x, y, lab$patient_id, tempdir())
-write_er_report(tempdir(), list(compact = model), metrics, n_train = nrow(lab))
+write_er_report(tempdir(), list(compact = model), metrics, n_train = model$metadata$training_patients
 ```
 
 Note that `example_labeled.csv` is a demonstration subset: it mixes patients
